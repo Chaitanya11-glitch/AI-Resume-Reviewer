@@ -1,0 +1,7 @@
+# Copy this file to application-local.properties for local development.
+# Do not commit application-local.properties.
+
+DB_URL=jdbc:mysql://localhost:3306/AI_Project?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+DB_USERNAME=root
+DB_PASSWORD=your-mysql-password
+GEMINI_API_KEY=your-gemini-api-key
